@@ -34,3 +34,24 @@ print(df.isnull().sum())
 
 # Duplicate rows
 print(df.duplicated().sum())
+
+# Example numerical dataset for statistics
+marks = pd.Series([60, 70, 70, 80, 100])
+
+print("Mean:", marks.mean())
+print("Median:", marks.median())
+print("Mode:", marks.mode().tolist())
+
+print("Minimum:", marks.min())
+print("Maximum:", marks.max())
+
+print("Range:", marks.max() - marks.min())
+
+print("Variance:", marks.var())
+print("Standard deviation:", marks.std())
+
+print("Q1:", marks.quantile(0.25))
+print("Q3:", marks.quantile(0.75))
+
+print("IQR:", marks.quantile(0.75) - marks.quantile(0.25))
+
